@@ -1,0 +1,27 @@
+import random
+
+secret = random.randint(1, 20)
+attempts = 0
+
+print("START GUESS")
+print("Guess a number from 1 to 30!")
+
+while True:
+    guess = input("Your guess: ")
+
+    if not guess.isdigit():
+        print("Enter a number!")
+        continue
+    guess = int(guess)
+    attempts += 1
+    if guess < secret:
+        print("Too low!")
+    elif guess > secret:
+        print("Too high") 
+    else:
+        print("YOU WON!")
+        print("Attempts:", attempts)
+    break
+print("Thanks for plazing STAR GUESS!")
+print("Hope zou enjozed the game!")
+print("See you next time!")
