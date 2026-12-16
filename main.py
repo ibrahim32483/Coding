@@ -1,6 +1,6 @@
 import random
 
-secret = random.randint(1, 20)
+secret = random.randint(1, 30)
 attempts = 0
 
 print("START GUESS")
