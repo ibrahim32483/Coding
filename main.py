@@ -17,11 +17,11 @@ while True:
     if guess < secret:
         print("Too low!")
     elif guess > secret:
-        print("Too high") 
+        print("Too high!")
     else:
         print("YOU WON!")
         print("Attempts:", attempts)
-    break
-print("Thanks for plazing STAR GUESS!")
-print("Hope zou enjozed the game!")
+        break
+print("Thanks for playing STAR GUESS!")
+print("Hope you enjoyed the game!")
 print("See you next time!")
